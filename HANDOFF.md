@@ -8,19 +8,19 @@ All in `src/config.json`; the site leaves anything blank off rather than inventi
 
 | Field | Status |
 |---|---|
-| **Founders** | None yet. The team sections show only the company email. |
+| **Team** | Danjuma Muhammad, **CEO** (as you gave it on 20 Dec 2026, not "Founder"). Shown on the home page, About (`#team`) and the footer ("Led by Danjuma Muhammad, CEO."); the structured data lists Danjuma Muhammad as an employee with the job title CEO, not as a founder. Add a LinkedIn URL, photo or short bio in `src/config.json` if wanted. |
 | Legal name, registration country | Blank. Terms has no governing-law clause until the country is set. |
 | Address | Blank. |
 | Company LinkedIn | Blank. The concept says `linkedin.com/company/vartmark` could not be verified. |
-| Form endpoint | Blank, so the contact form opens a pre-filled email to `hello@vartmark.top`. `infra/contact-form/` has an optional Lambda + SES handler. |
+| Form endpoint | Blank, so the contact form opens a pre-filled email to `danjuma@vartmark.top`. `infra/contact-form/` has an optional Lambda + SES handler. |
 
 ## Name and domain
 
 | Item | Status |
 |---|---|
 | **Name** | **Vartmark**, as you confirmed on 20 Dec 2026. The concept document spells it "Vatmark" throughout; the site uses Vartmark everywhere. |
-| **Domain** | `vartmark.top`, in your Spaceship account (registered 17 Dec 2026; auto-renew **off**, expires 17 Dec 2027). It has no web records yet, so the address does not open a site until it is connected to a host such as Vercel. The site uses `vartmark.top` and `hello@vartmark.top`. |
-| **Business email** | `hello@vartmark.top`, a working value. Create the mailbox (or forwarding), or tell me the address you want, such as one in the founder's name. |
+| **Domain** | `vartmark.top`, in your Spaceship account (registered 17 Dec 2026; auto-renew **off**, expires 17 Dec 2027). It has no web records yet, so the address does not open a site until it is connected to a host such as Vercel. The site uses `vartmark.top`. |
+| **Business email** | `danjuma@vartmark.top`, chosen by you on 20 Dec 2026. Not set up yet: create the mailbox (or forwarding) on `vartmark.top` before using it on forms or the AWS application. |
 | Name conflict | The concept's check was for "Vatmark" and found no company by that name; the closest VAT-sector names were VAT IT and Vatglobal. "Vartmark" has **not** been checked. Run a web and CAC name search before registering the company. |
 
 ## Positioning choices made on the site
