@@ -1,4 +1,4 @@
-/* Vatmark design system
+/* Vartmark design system
    A ledger: cool lavender-white paper, a deep ink-violet for panels and
    primary actions, and a mint "cleared" green for the accent.
    A characterful grotesque for headlines, a plain sans for text, and a
@@ -586,7 +586,7 @@ td.num, th.num { text-align: right; }
 .track li.now { background: var(--clay-soft); }
 @media (max-width: 480px) { .track { grid-template-columns: 1fr 1fr; } }
 
-/* ---------------- Vatmark additions ---------------- */
+/* ---------------- Vartmark additions ---------------- */
 .mono { font-family: var(--font-mono); font-size: .88em; }
 .wscale { margin: 4px 0 2px; }
 .wtrack { position: relative; height: 34px; border-radius: 8px; background: var(--paper-2); border: 1px solid var(--line); overflow: hidden; }
@@ -613,5 +613,5 @@ td.num, th.num { text-align: right; }
 .card-mini.bad b { color: var(--risk); }
 .wscale .key i.k-over.bad { background: var(--risk); }
 
-/* Vatmark: long IRNs and naira amounts wrap on phones */
+/* Vartmark: long IRNs and naira amounts wrap on phones */
 @media (max-width: 560px) { .ledger.cost td { white-space: normal; overflow-wrap: anywhere; } .ledger.cost { table-layout: fixed; width: 100%; } .ledger.cost th:first-child { width: 58%; } }

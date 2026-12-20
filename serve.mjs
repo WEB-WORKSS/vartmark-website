@@ -23,4 +23,4 @@ http.createServer((req, res) => {
   }
   res.writeHead(200, { 'Content-Type': types[path.extname(file)] || 'application/octet-stream' });
   fs.createReadStream(file).pipe(res);
-}).listen(port, () => console.log(`Vatmark preview on http://localhost:${port}`));
+}).listen(port, () => console.log(`Vartmark preview on http://localhost:${port}`));

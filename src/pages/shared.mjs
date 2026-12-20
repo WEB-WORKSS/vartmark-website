@@ -1,5 +1,5 @@
 // Published facts used on the site. Each was checked on 19 Dec 2026 against the linked page.
-// They describe Nigeria's e-invoicing rollout, not Vatmark's results.
+// They describe Nigeria's e-invoicing rollout, not Vartmark's results.
 
 export const URLS = {
   kpmg: 'https://kpmg.com/us/en/taxnewsflash/news/2026/02/nigeria-phased-rollout-e-invoicing-electronic-fiscal-system',
@@ -20,6 +20,6 @@ export const SIGNALS = [
   { title: 'Suppliers arrive in waves', text: 'Large taxpayers started in November 2025, medium ones in July 2026 and smaller ones only in July 2027, so a buyer\'s suppliers will be at different stages for more than a year.', source: 'KPMG, Feb 2026', url: URLS.kpmg }
 ];
 
-export const LIMIT_NOTE = 'Vatmark checks the invoices you receive and keeps the record. It is not a tax adviser or an accredited access point provider, it does not issue invoices or file returns, and it does not confirm invoices with the NRS. What you claim stays your decision and your adviser\'s.';
+export const LIMIT_NOTE = 'Vartmark checks the invoices you receive and keeps the record. It is not a tax adviser or an accredited access point provider, it does not issue invoices or file returns, and it does not confirm invoices with the NRS. What you claim stays your decision and your adviser\'s.';
 
-export const SOURCE_NOTE = 'These sources describe Nigeria\'s e-invoicing rollout as published between May 2025 and February 2026. The schedule has shifted since it was first announced and may shift again. None of this is a result achieved by Vatmark, which has no customers yet.';
+export const SOURCE_NOTE = 'These sources describe Nigeria\'s e-invoicing rollout as published between May 2025 and February 2026. The schedule has shifted since it was first announced and may shift again. None of this is a result achieved by Vartmark, which has no customers yet.';

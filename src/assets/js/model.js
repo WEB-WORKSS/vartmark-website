@@ -1,7 +1,7 @@
-// Vatmark sample data and checks, shared by the build (page visuals) and the in-browser demo.
+// Vartmark sample data and checks, shared by the build (page visuals) and the in-browser demo.
 // Everything here is fictional: the buyer, the suppliers, their TINs, invoice numbers, IRNs,
 // amounts and the earlier months' figures. The IRNs are made up and do not follow the real format.
-// The checks are Vatmark's own rules for the demo, not the text of any law or NRS guideline.
+// The checks are Vartmark's own rules for the demo, not the text of any law or NRS guideline.
 // No invoice is read, no AI runs, nothing is checked with the NRS, and nothing is sent to a supplier.
 
 export const CUSTOMER = { name: 'Coastline Distributors', short: 'Coastline', tin: '21874509-0001', what: 'drinks and household goods distributor', where: 'Ikeja, Lagos', turnover: '₦3.2bn' };
@@ -160,7 +160,7 @@ export const statusChip = (k) => `<span class="verdict ${STATUS[k][0]}">${STATUS
 const row = (name, val, note, ok) => `<tr class="${ok === false ? 'flag' : ''}"><th scope="row">${name}${note ? `<span class="reg">${note}</span>` : ''}</th><td${ok === false ? ' class="neg"' : ''}>${val}</td></tr>`;
 export function invoiceTable(v) {
   const s = SUPPLIERS[v.sup], ev = expectedVat(v), dup = dupOf(v);
-  return `<table class="ledger cost"><caption class="sr-only">Sample invoice ${esc(v.no)} from ${esc(s.name)}, as read, with Vatmark's checks</caption><thead><tr><th scope="col">Invoice ${esc(v.no)}</th><th scope="col">As read</th></tr></thead><tbody>
+  return `<table class="ledger cost"><caption class="sr-only">Sample invoice ${esc(v.no)} from ${esc(s.name)}, as read, with Vartmark's checks</caption><thead><tr><th scope="col">Invoice ${esc(v.no)}</th><th scope="col">As read</th></tr></thead><tbody>
     ${row('Received as', FORMS[v.form], '', v.form === 'einv' ? undefined : false)}
     ${row('IRN', v.irn ? esc(v.irn) : 'None', dup && v.irn === dup.irn ? `Also on ${dup.id}` : '', v.irn ? !(dup && v.irn === dup.irn) : false)}
     ${row('Stamp or QR code', v.stamp ? 'Present' : 'None', '', v.stamp)}

@@ -1,4 +1,4 @@
-// Build the static Vatmark site into ./dist
+// Build the static Vartmark site into ./dist
 // Usage: node build.mjs
 import fs from 'node:fs';
 import path from 'node:path';

@@ -1,8 +1,8 @@
-// Vatmark in-browser demo. Runs entirely on sample data from model.js.
+// Vartmark in-browser demo. Runs entirely on sample data from model.js.
 // No invoice is read, no AI runs, nothing is checked with the NRS or sent to a supplier. State lives in localStorage only.
 import { CUSTOMER, PERIOD, TODAY, RATE, SUPPLIERS, FORMS, INVOICES, PAST, byId, label, freshState, flags, cleared, openFlags, status, claimable, totals, supplierRows, statusChip, invoiceTable, draftRequest, draftNote, scheduleRows, scheduleCsv, expectedVat, naira, nm } from './model.js';
 
-const KEY = 'vatmark-demo-v1';
+const KEY = 'vartmark-demo-v1';
 const app = document.getElementById('demo-app');
 const esc = (s = '') => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const sv = (p) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${p}</svg>`;
@@ -65,7 +65,7 @@ function settings() {
   const opt = [['fail', 'At risk'], ['review', 'To review']];
   return `<div class="card settings" aria-label="Your settings">
     <div class="set"><span class="lbl" id="s-irn-l">Invoices with no IRN count as</span><div class="seg-btns" role="group" aria-labelledby="s-irn-l">${opt.map(([k, t]) => `<button type="button" class="btn btn-line btn-sm" data-noirn="${k}" aria-pressed="${st.noirn === k}">${t}</button>`).join('')}</div></div>
-    <p class="small muted set-note">A sample setting. How to treat paper and PDF invoices during the switch to e-invoicing is a question for your tax adviser; ${'Vatmark'} lets you set it. Today in the demo is ${TODAY}.</p>
+    <p class="small muted set-note">A sample setting. How to treat paper and PDF invoices during the switch to e-invoicing is a question for your tax adviser; ${'Vartmark'} lets you set it. Today in the demo is ${TODAY}.</p>
   </div>`;
 }
 
@@ -119,7 +119,7 @@ function viewInvoice(id) {
         <div class="card"><h3>${ICON.doc} Invoice as read</h3><p class="small muted">Pre-set for the demo. In the product, read from the e-invoice, the PDF or a photo, then checked against your supplier records and the ${RATE}% VAT rate.</p>${invoiceTable(v)}</div>
       </div>
       <div class="col">
-        <div class="card"><h3>${ICON.alert} Findings</h3><p class="small muted">Vatmark's own checks on sample data. Clear a finding only with a reason; it stays on the record.</p>${findingActions(v)}</div>
+        <div class="card"><h3>${ICON.alert} Findings</h3><p class="small muted">Vartmark's own checks on sample data. Clear a finding only with a reason; it stays on the record.</p>${findingActions(v)}</div>
         <div class="card"><h3>${ICON.coin} Claim decision</h3>${decisionCard(v)}</div>
       </div>
     </div>`;
@@ -174,7 +174,7 @@ app.addEventListener('click', (e) => {
   if (ds.act === 'reset') { st = { v: 1, ...freshState() }; filter = 'all'; save(); say('Demo reset. Findings, decisions, drafts and settings are back to the start.'); render(true); return; }
   if (ds.act === 'csv') {
     const blob = new Blob([scheduleCsv(st)], { type: 'text/csv;charset=utf-8' }), a = document.createElement('a');
-    a.href = URL.createObjectURL(blob); a.download = 'vatmark-demo-input-vat-november-2026.csv'; document.body.appendChild(a); a.click(); a.remove();
+    a.href = URL.createObjectURL(blob); a.download = 'vartmark-demo-input-vat-november-2026.csv'; document.body.appendChild(a); a.click(); a.remove();
     setTimeout(() => URL.revokeObjectURL(a.href), 1000);
     record('Ledger', `Schedule downloaded: ${scheduleRows(st).length} invoices, ${naira(totals(st).safe)} of VAT`); save(); say('CSV made in your browser from the sample data.'); render(); keepFocus('[data-act="csv"]'); return;
   }

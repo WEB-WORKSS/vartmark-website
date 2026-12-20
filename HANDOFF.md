@@ -1,4 +1,4 @@
-# Vatmark: handoff notes
+# Vartmark: handoff notes
 
 What was built, what it rests on, and what to confirm before the site goes live. Written 19 December 2026.
 
@@ -11,19 +11,21 @@ All in `src/config.json`; the site leaves anything blank off rather than inventi
 | **Founders** | None yet. The team sections show only the company email. |
 | Legal name, registration country | Blank. Terms has no governing-law clause until the country is set. |
 | Address | Blank. |
-| Company LinkedIn | Blank. The concept says `linkedin.com/company/vatmark` could not be verified. |
-| Form endpoint | Blank, so the contact form opens a pre-filled email to `hello@vatmark.site`. `infra/contact-form/` has an optional Lambda + SES handler. |
+| Company LinkedIn | Blank. The concept says `linkedin.com/company/vartmark` could not be verified. |
+| Form endpoint | Blank, so the contact form opens a pre-filled email to `hello@vartmark.top`. `infra/contact-form/` has an optional Lambda + SES handler. |
 
 ## Name and domain
 
 | Item | Status |
 |---|---|
-| **Domain** | `vatmark.site` was **available** on 19 Dec 2026 (US$1.98 for the first year). **Not bought.** It is not in your Spaceship account. The site uses `vatmark.site` and `hello@vatmark.site`; `getvatmark.site` and `vatmarkhq.site` were also available. |
-| Name conflict | The concept found no company called Vatmark; the closest VAT-sector names are VAT IT and Vatglobal. Not re-checked here. Run a CAC name search before registering the company. |
+| **Name** | **Vartmark**, as you confirmed on 20 Dec 2026. The concept document spells it "Vatmark" throughout; the site uses Vartmark everywhere. |
+| **Domain** | `vartmark.top`, in your Spaceship account (registered 17 Dec 2026; auto-renew **off**, expires 17 Dec 2027). It has no web records yet, so the address does not open a site until it is connected to a host such as Vercel. The site uses `vartmark.top` and `hello@vartmark.top`. |
+| **Business email** | `hello@vartmark.top`, a working value. Create the mailbox (or forwarding), or tell me the address you want, such as one in the founder's name. |
+| Name conflict | The concept's check was for "Vatmark" and found no company by that name; the closest VAT-sector names were VAT IT and Vatglobal. "Vartmark" has **not** been checked. Run a web and CAC name search before registering the company. |
 
 ## Positioning choices made on the site
 
-- **The buyer's side only.** The site says plainly that Vatmark doesn't issue or transmit invoices, file returns, or connect to the NRS platform today, and sits beside a company's e-invoicing provider and accounting software.
+- **The buyer's side only.** The site says plainly that Vartmark doesn't issue or transmit invoices, file returns, or connect to the NRS platform today, and sits beside a company's e-invoicing provider and accounting software.
 - **Not tax advice.** Every page that describes checks says the claim decision stays with the customer and its adviser. The demo lets the user choose whether an invoice with no IRN counts as "at risk" or "to review", because how to treat paper and PDF invoices during the switch is an adviser's question.
 - **No named competitors.** The comparison table compares ways of working (spreadsheet, accounting software, sending-side e-invoicing provider). The concept's competitor research (DigiTax, Doftwerks, Zoho Books) isn't on the site.
 

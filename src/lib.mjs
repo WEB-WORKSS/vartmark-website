@@ -1,4 +1,4 @@
-// Shared layout, icons and product visuals for the Vatmark site build.
+// Shared layout, icons and product visuals for the Vartmark site build.
 import { CUSTOMER, PERIOD, RATE, SUPPLIERS, FORMS, INVOICES, PAST, byId, freshState, flags, status, totals, supplierRows, statusChip, invoiceTable, flagList, scheduleRows, naira, nm } from './assets/js/model.js';
 
 export const esc = (s = '') => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -43,7 +43,7 @@ export const LOGO_SVG = '<rect width="32" height="32" rx="8" fill="#1b1636"/><pa
 export function logoMark(size = 32) {
   return `<svg width="${size}" height="${size}" viewBox="0 0 32 32" aria-hidden="true" focusable="false">${LOGO_SVG}</svg>`;
 }
-const wordmark = '<span class="wordmark">Vat<b>mark</b></span>';
+const wordmark = '<span class="wordmark">Vart<b>mark</b></span>';
 
 /* ---------------- Badges & chips ---------------- */
 const B = { now: ['badge-now', 'Available now'], dev: ['badge-dev', 'In development'], roadmap: ['badge-roadmap', 'Roadmap'], proposed: ['badge-proposed', 'Proposed'], sample: ['badge-sample', 'Sample data'] };
@@ -123,7 +123,7 @@ export function layout(c, p) {
     ...(c.legalName ? { legalName: c.legalName } : {}),
     url: site + '/', logo: site + '/assets/img/logo-mark.svg', email: c.email, foundingDate: String(c.foundedYear),
     slogan: 'Claim every naira of input VAT.',
-    description: 'Vatmark is building software for Nigerian companies that checks the invoices they receive from suppliers against the e-invoicing rules: it reads e-invoices, PDFs and photos, flags invoices without an IRN or with mismatched supplier, buyer or VAT details, keeps an input-VAT ledger by supplier and month, tracks which suppliers send validated e-invoices, and exports a clean schedule for the VAT return.',
+    description: 'Vartmark is building software for Nigerian companies that checks the invoices they receive from suppliers against the e-invoicing rules: it reads e-invoices, PDFs and photos, flags invoices without an IRN or with mismatched supplier, buyer or VAT details, keeps an input-VAT ledger by supplier and month, tracks which suppliers send validated e-invoices, and exports a clean schedule for the VAT return.',
     ...(c.founders.length ? { [c.founders.some((f) => /founder/i.test(f.title)) ? 'founder' : 'employee']: c.founders.map((f) => ({ '@type': 'Person', name: f.name, jobTitle: f.title, ...(f.linkedin ? { sameAs: [f.linkedin] } : {}) })) } : {}),
     ...(c.address ? { address: c.address } : {}),
     ...(c.companyLinkedin ? { sameAs: [c.companyLinkedin] } : {}),
